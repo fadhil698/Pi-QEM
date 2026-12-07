@@ -1,0 +1,75 @@
+{
+  "noise_kind": "custom_noise",
+  "aer_noiseless": {
+    "mean": 0.007253980053070284,
+    "max": 0.027219199719515724
+  },
+  "aer_noiseless_info": {
+    "kind": "NoisyAer",
+    "noiseless": true,
+    "transpile": false,
+    "layout": null,
+    "ops": {
+      "ry": 24,
+      "cx": 15,
+      "barrier": 6
+    },
+    "depth": 19,
+    "backend": null
+  },
+  "noisy_cfg": {
+    "mean": 0.06322975633771294,
+    "max": 0.20861630157538114
+  },
+  "noisy_cfg_info": {
+    "kind": "NoisyAer",
+    "noiseless": false,
+    "transpile": true,
+    "layout": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ops": {
+      "sx": 48,
+      "rz": 48,
+      "cx": 15,
+      "barrier": 6
+    },
+    "depth": 31,
+    "backend": "custom_noise"
+  },
+  "noisy_h2style": {
+    "mean": 0.06051651206353278,
+    "max": 0.20324528515108709
+  },
+  "noisy_h2style_info": {
+    "kind": "NoisyAer",
+    "noiseless": false,
+    "transpile": false,
+    "layout": null,
+    "ops": {
+      "ry": 24,
+      "cx": 15,
+      "barrier": 6
+    },
+    "depth": 19,
+    "backend": "custom_noise"
+  },
+  "shot_noise_floor": 0.007253980053070284,
+  "noise_visible_cfg": true,
+  "noise_visible_h2style": true,
+  "noise_model_instructions": [
+    "cx",
+    "measure",
+    "sx",
+    "x"
+  ],
+  "logical_cx": 15,
+  "isa_two_qubit_ops": {
+    "cx": 15
+  }
+}

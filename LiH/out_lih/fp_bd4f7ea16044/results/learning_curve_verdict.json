@@ -1,0 +1,44 @@
+{
+  "all|mae_subset": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.023824753727123504,
+    "se": 0.004769292622589952,
+    "plateau": true
+  },
+  "all|mae_all": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.023824753727123504,
+    "se": 0.004769292622589952,
+    "plateau": true
+  },
+  "single__IIIIIZ|mae_subset": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.048144375335821776,
+    "se": 0.03223111903811679,
+    "plateau": true
+  },
+  "single__IIIIIZ|mae_all": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": -0.0037725675691466475,
+    "se": 0.002513352758254468,
+    "plateau": true
+  },
+  "single__YZYYZY|mae_subset": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": -0.05615562359718616,
+    "se": 0.02403177754077409,
+    "plateau": true
+  },
+  "single__YZYYZY|mae_all": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": -0.020359779349307713,
+    "se": 0.005134971282981415,
+    "plateau": true
+  }
+}

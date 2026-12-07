@@ -1,0 +1,86 @@
+{
+  "all|mae_subset": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.0019491157694681803,
+    "se": 0.006216491693182574,
+    "plateau": true
+  },
+  "all|mae_all": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.0019491157694681803,
+    "se": 0.006216491693182574,
+    "plateau": true
+  },
+  "single__IIIZ|mae_subset": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.014486746939191088,
+    "se": 0.015203869898733274,
+    "plateau": true
+  },
+  "single__IIIZ|mae_all": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.015808287814435922,
+    "se": 0.004988818611320871,
+    "plateau": true
+  },
+  "single__XXXX|mae_subset": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.008620029388489147,
+    "se": 0.01936982448991525,
+    "plateau": true
+  },
+  "single__XXXX|mae_all": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.03851817024836795,
+    "se": 0.007111666066733956,
+    "plateau": true
+  },
+  "single__XXYY|mae_subset": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.011058119209566617,
+    "se": 0.02320091268519239,
+    "plateau": true
+  },
+  "single__XXYY|mae_all": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.011685317787993732,
+    "se": 0.017138104412197562,
+    "plateau": true
+  },
+  "single__ZIII|mae_subset": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.05840720567768694,
+    "se": 0.03290618181461951,
+    "plateau": true
+  },
+  "single__ZIII|mae_all": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.04019287151015705,
+    "se": 0.004042778232144128,
+    "plateau": true
+  },
+  "single__ZZII|mae_subset": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": -0.03246570071580141,
+    "se": 0.01735741348208022,
+    "plateau": true
+  },
+  "single__ZZII|mae_all": {
+    "n_prev": 1500,
+    "n_last": 2000,
+    "relative_improvement": 0.013396813469905351,
+    "se": 0.0062802520175173964,
+    "plateau": true
+  }
+}

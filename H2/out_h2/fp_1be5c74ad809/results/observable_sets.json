@@ -1,0 +1,82 @@
+{
+  "all": {
+    "name": "all",
+    "kind": "all",
+    "terms": [
+      "IIIZ",
+      "IIZI",
+      "IZII",
+      "ZIII",
+      "IIZZ",
+      "IZIZ",
+      "ZIIZ",
+      "YYYY",
+      "XXYY",
+      "YYXX",
+      "XXXX",
+      "IZZI",
+      "ZIZI",
+      "ZZII"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.13115268420634793,
+    "weight_mean": 2.2857142857142856
+  },
+  "single__IIIZ": {
+    "name": "single__IIIZ",
+    "kind": "single",
+    "terms": [
+      "IIIZ"
+    ],
+    "weight_class": 1,
+    "roles": [
+      "max_variance"
+    ],
+    "var_mean": 0.22697183462970613,
+    "weight_mean": 1.0
+  },
+  "single__ZIII": {
+    "name": "single__ZIII",
+    "kind": "single",
+    "terms": [
+      "ZIII"
+    ],
+    "weight_class": 1,
+    "roles": [
+      "max_coeff",
+      "max_variance_2nd"
+    ],
+    "var_mean": 0.1598934212400975,
+    "weight_mean": 1.0
+  },
+  "single__YYYY": {
+    "name": "single__YYYY",
+    "kind": "single",
+    "terms": [
+      "YYYY"
+    ],
+    "weight_class": 4,
+    "roles": [
+      "min_variance",
+      "min_variance_global",
+      "negative_baseline"
+    ],
+    "var_mean": 0.09181445228279868,
+    "weight_mean": 4.0
+  },
+  "single__XXXX": {
+    "name": "single__XXXX",
+    "kind": "single",
+    "terms": [
+      "XXXX"
+    ],
+    "weight_class": 4,
+    "roles": [
+      "max_variance_maxweight",
+      "negative_baseline"
+    ],
+    "var_mean": 0.1085228160957423,
+    "weight_mean": 4.0
+  }
+}

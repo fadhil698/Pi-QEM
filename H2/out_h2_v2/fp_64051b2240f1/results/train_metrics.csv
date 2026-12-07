@@ -1,0 +1,7 @@
+note,set,kind,feature_mode,n_terms,rows_per_term,n_train
+cached,all,all,none,14,142.85714285714286,2000
+cached,single__IIIZ,single,none,1,2000.0,2000
+cached,single__IIZI,single,none,1,2000.0,2000
+cached,single__YYYY,single,none,1,2000.0,2000
+cached,single__XXXX,single,none,1,2000.0,2000
+cached,single__ZIII,single,none,1,2000.0,2000

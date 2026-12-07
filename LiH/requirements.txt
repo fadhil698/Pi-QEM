@@ -1,0 +1,10 @@
+joblib==1.5.2
+numpy==2.4.4
+pandas==3.0.2
+qiskit==2.2.3
+qiskit_aer==0.17.1
+qiskit_algorithms==0.4.0
+qiskit_ibm_runtime==0.43.1
+qiskit_nature==0.7.2
+scikit_learn==1.8.0
+tqdm==4.67.1

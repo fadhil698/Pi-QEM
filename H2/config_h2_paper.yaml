@@ -1,0 +1,32 @@
+# ============================================================================
+# config_h2_paper.yaml -- varian yang MENIRU protokol paper H2 (bukan protokol LiH)
+# Pakai bila yang dimaksud "parameter program terdahulu" adalah pipeline H2 asli
+# (run_experiment.py / qem_pipeline.py). Hanya key yang berbeda dari config_h2.yaml.
+#   python run_h2.py --config config_h2_paper.yaml
+# Catatan: FakeAthensV2 + gaya tanpa-transpile + label ideal ber-shot-noise BELUM teruji
+# (butuh qiskit/Aer di mesin Anda). Jalankan `--stage diag` dulu.
+# ============================================================================
+
+output_dir: out_h2_paper
+
+observables:                  # 6 model utama saja (lihat config_h2.yaml)
+  single_per_weight: 0
+  wdual_per_weight: 0
+  wtriple_per_weight: 0
+  random_pairs: 0
+  random_triples: 0
+  include_extremes: true
+
+ansatz:
+  reps: 2                     # 12 parameter, seperti paper H2
+
+noise:
+  backend: FakeAthensV2       # device H2 di paper (5 qubit, jalur linear 4 qubit tersedia)
+  transpile: false            # paper H2: circuit tanpa transpile (gerbang ry tanpa noise; lihat diag)
+  layout: none
+
+data:
+  ideal_mode: aer             # label ideal dari Aer noiseless (ikut ber-shot-noise), seperti paper H2
+
+levelB:
+  maxiter: 125                # SPSA maxiter paper H2

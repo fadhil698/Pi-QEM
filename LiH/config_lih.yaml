@@ -1,0 +1,89 @@
+# ============================================================================
+# config_lih.yaml -- konfigurasi pipeline Pi-QEM / RF-QEM untuk LiH
+# Hanya key yang berbeda dari default (common.DEFAULTS) yang perlu ditulis, tetapi
+# semua nilai di bawah sengaja dieksplisitkan agar mudah diaudit dan dicatat di paper.
+# Override cepat dari CLI:  python run_lih.py --set ansatz.reps=3 --set data.n_circuits=2000
+# H2 TIDAK memakai file ini; pipeline H2 (run_experiment.py, config_*.yaml) tidak diubah.
+# ============================================================================
+
+seed: 170                     # benih induk; semua theta/benih Aer diturunkan deterministik darinya
+output_dir: out_lih           # hasil di out_lih/fp_<fingerprint>/ (fingerprint = hash parameter DATA)
+
+molecule:
+  source: qiskit              # qiskit (PySCF + qiskit-nature 0.7.x). h2_builtin/synthetic = selftest saja
+  active_space: 6q            # 6q = freeze core + remove orbital [3,4] (6 qubit) | 10q | 12q
+  reference_bond_length: 1.6  # R untuk variance, observable set, dan training (ekuilibrium LiH)
+  bond_lengths: [1.0, 1.6, 2.4, 3.2]   # R evaluasi (Level A/B). Ubah di sini bila perlu.
+  cache_dir: hamiltonians     # cache JSON Hamiltonian per (active_space, R)
+  full_space_check: true      # stage ham: hitung galat reduksi 6q vs FCI 12 qubit (mengisi [TBD] di draft)
+
+ansatz:                       # identik dengan pipeline H2 kecuali reps
+  rotation_blocks: [ry]
+  entanglement: linear
+  entanglement_blocks: cx
+  reps: 3                     # LiH: 3 (24 parameter). H2 di paper: 2. Cek reps=3 di semua R: lihat log theta*
+  theta_min: -5            # sama dengan run H2 terbaru (theta ~ U[-5, 5])
+  theta_max: 5
+
+noise:
+  kind: fake_backend          # fake_backend | mock (mock hanya untuk selftest)
+  backend: FakeMumbaiV2       # 27 qubit; backend 7-qubit H-shape (Casablanca dst) TIDAK punya jalur linear 6 qubit
+  layout: auto                # auto = jalur 6-qubit native dengan error 2q+readout terkecil | none | [p0,...,p5]
+  transpile: true             # true: seluruh gerbang (rz/sx/cx) kena noise. false = gaya pipeline H2 (lihat diag)
+  optimization_level: 1
+  seed_transpiler: 170
+  mock_strength: 0.15         # hanya untuk kind: mock
+
+variance:                     # exact variance noiseless
+  M: 4000                     # jumlah theta (naikkan jika stage obs memperingatkan konvergensi)
+  n_boot: 200
+  batch: 500
+
+observables:                  # seleksi HANYA dari Pauli weight dan exact variance (tanpa koefisien)
+  single_per_weight: 0        # single terstratifikasi: 5 suku acak (seed) per kelas weight
+  wdual_per_weight: 0        # W-dual: 5 pasangan acak dalam tiap kelas weight (H2: semua pasangan)
+  wtriple_per_weight: 0       # W-triple: 5 tripel acak dalam tiap kelas weight
+  random_pairs: 0             # control: 5 pasangan acak lintas weight
+  random_triples: 0
+  include_extremes: true      # tambahkan single dgn variance maks (max_variance) & min (negative baseline)
+  observables:
+  min_variance_mode: max_weight
+  keep_global_min: false
+data:
+  n_circuits: 2000            # baris training per model (anggaran total, round-robin) -- sama dengan H2
+  n_test_per_term: 50         # test set per suku, TERPISAH dari n_circuits
+  precision: 0.01             # default_precision Aer EstimatorV2 (~1e4 shots), seperti H2
+  ideal_mode: exact           # exact = label statevector eksak | aer = noiseless Aer ber-shot-noise (seperti H2)
+  chunk: 50                   # unit paralel & unit seed
+  workers: 8                  # proses paralel (set sesuai jumlah core)
+
+train:
+  n_estimators: 100           # RandomForest, sama dengan H2
+  random_state: 42
+  test_size: 0.2              # model akhir dilatih pada 80% (perilaku TrainML H2)
+  feature_modes: [onehot]     # onehot = kode H2
+  ablation:                   # model tambahan tanpa one-hot (Eq. 21 paper) untuk set terpilih
+    enabled: false
+    feature_mode: none
+    sets: ["all", "role:max_variance", "role:min_variance"]
+
+learning_curve:               # cek apakah MAE sudah mendatar pada n_circuits = 2000 (dari data training)
+  enabled: true
+  sets: ["all", "role:max_variance", "role:min_variance"]
+  sizes: [250, 500, 1000, 1500, 2000]
+  max_size: 2000              # naikkan (mis. 4000) untuk menguji di luar 2000; pool diperpanjang otomatis
+  n_repeats: 5
+
+levelA:                       # HASIL UTAMA: error energi pada theta tetap
+  n_random_theta: 20
+  restarts: 20                # restart L-BFGS-B untuk theta*
+  zne: false                  # true menambah baseline ZNE (2x biaya simulasi noisy)
+  chem_acc_mha: 1.6
+
+levelB:                       # pelengkap, MAHAL: SPSA penuh dengan x0 berpasangan
+  enabled: false
+  bond_lengths: [1.0]
+  sets: ["all", "role:max_variance", "role:min_variance"]
+  n_runs: 8
+  maxiter: 500
+  include_noisy: true

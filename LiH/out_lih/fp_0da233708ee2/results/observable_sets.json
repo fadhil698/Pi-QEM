@@ -1,0 +1,1326 @@
+{
+  "all": {
+    "name": "all",
+    "kind": "all",
+    "terms": [
+      "IIIIIZ",
+      "IIIIYY",
+      "IIIIXX",
+      "IIIYZY",
+      "IIIXZX",
+      "IIIIZI",
+      "IIIYYI",
+      "IIIXXI",
+      "IIIZII",
+      "IIZIII",
+      "IYYIII",
+      "IXXIII",
+      "YZYIII",
+      "XZXIII",
+      "IZIIII",
+      "YYIIII",
+      "XXIIII",
+      "ZIIIII",
+      "IIIIZZ",
+      "IIIYYZ",
+      "IIIXXZ",
+      "IIIZIZ",
+      "IIZIIZ",
+      "IYYIIZ",
+      "IXXIIZ",
+      "YZYIIZ",
+      "XZXIIZ",
+      "IZIIIZ",
+      "YYIIIZ",
+      "XXIIIZ",
+      "ZIIIIZ",
+      "IIIYIY",
+      "IIIXIX",
+      "IIIZYY",
+      "IIIZXX",
+      "IIZIYY",
+      "IIZIXX",
+      "IYYIYY",
+      "IXXIYY",
+      "IYYIXX",
+      "IXXIXX",
+      "YZYIYY",
+      "XZXIYY",
+      "YZYIXX",
+      "XZXIXX",
+      "IZIIYY",
+      "IZIIXX",
+      "YYIIYY",
+      "XXIIYY",
+      "YYIIXX",
+      "XXIIXX",
+      "ZIIIYY",
+      "ZIIIXX",
+      "IIZYZY",
+      "IIZXZX",
+      "IYYYZY",
+      "IXXYZY",
+      "IYYXZX",
+      "IXXXZX",
+      "YZYYZY",
+      "XZXYZY",
+      "YZYXZX",
+      "XZXXZX",
+      "IZIYZY",
+      "IZIXZX",
+      "YYIYZY",
+      "XXIYZY",
+      "YYIXZX",
+      "XXIXZX",
+      "ZIIYZY",
+      "ZIIXZX",
+      "IIIZZI",
+      "IIZIZI",
+      "IYYIZI",
+      "IXXIZI",
+      "YZYIZI",
+      "XZXIZI",
+      "IZIIZI",
+      "YYIIZI",
+      "XXIIZI",
+      "ZIIIZI",
+      "IIZYYI",
+      "IIZXXI",
+      "IYYYYI",
+      "IXXYYI",
+      "IYYXXI",
+      "IXXXXI",
+      "YZYYYI",
+      "XZXYYI",
+      "YZYXXI",
+      "XZXXXI",
+      "IZIYYI",
+      "IZIXXI",
+      "YYIYYI",
+      "XXIYYI",
+      "YYIXXI",
+      "XXIXXI",
+      "ZIIYYI",
+      "ZIIXXI",
+      "IIZZII",
+      "IYYZII",
+      "IXXZII",
+      "YZYZII",
+      "XZXZII",
+      "IZIZII",
+      "YYIZII",
+      "XXIZII",
+      "ZIIZII",
+      "IZZIII",
+      "YYZIII",
+      "XXZIII",
+      "ZIZIII",
+      "YIYIII",
+      "XIXIII",
+      "ZYYIII",
+      "ZXXIII",
+      "ZZIIII"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.05103484712941745,
+    "weight_mean": 3.282051282051282
+  },
+  "single__IIIIIZ": {
+    "name": "single__IIIIIZ",
+    "kind": "single",
+    "terms": [
+      "IIIIIZ"
+    ],
+    "weight_class": 1,
+    "roles": [
+      "max_variance"
+    ],
+    "var_mean": 0.21786649003894212,
+    "weight_mean": 1.0
+  },
+  "single__IIIIZI": {
+    "name": "single__IIIIZI",
+    "kind": "single",
+    "terms": [
+      "IIIIZI"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.12824925856579905,
+    "weight_mean": 1.0
+  },
+  "single__IIIZII": {
+    "name": "single__IIIZII",
+    "kind": "single",
+    "terms": [
+      "IIIZII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.08653416897801287,
+    "weight_mean": 1.0
+  },
+  "single__IIZIII": {
+    "name": "single__IIZIII",
+    "kind": "single",
+    "terms": [
+      "IIZIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.06492905272679268,
+    "weight_mean": 1.0
+  },
+  "single__ZIIIII": {
+    "name": "single__ZIIIII",
+    "kind": "single",
+    "terms": [
+      "ZIIIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.09612004657557555,
+    "weight_mean": 1.0
+  },
+  "single__IIIXIX": {
+    "name": "single__IIIXIX",
+    "kind": "single",
+    "terms": [
+      "IIIXIX"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.05869718488954544,
+    "weight_mean": 2.0
+  },
+  "single__IIZZII": {
+    "name": "single__IIZZII",
+    "kind": "single",
+    "terms": [
+      "IIZZII"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.07196401176747222,
+    "weight_mean": 2.0
+  },
+  "single__IZIIIZ": {
+    "name": "single__IZIIIZ",
+    "kind": "single",
+    "terms": [
+      "IZIIIZ"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.040574301141522655,
+    "weight_mean": 2.0
+  },
+  "single__ZIIZII": {
+    "name": "single__ZIIZII",
+    "kind": "single",
+    "terms": [
+      "ZIIZII"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.05550426144599622,
+    "weight_mean": 2.0
+  },
+  "single__ZIZIII": {
+    "name": "single__ZIZIII",
+    "kind": "single",
+    "terms": [
+      "ZIZIII"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.07230034715182347,
+    "weight_mean": 2.0
+  },
+  "single__IIZXXI": {
+    "name": "single__IIZXXI",
+    "kind": "single",
+    "terms": [
+      "IIZXXI"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.04684981300899823,
+    "weight_mean": 3.0
+  },
+  "single__IZIYYI": {
+    "name": "single__IZIYYI",
+    "kind": "single",
+    "terms": [
+      "IZIYYI"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.02966416749644446,
+    "weight_mean": 3.0
+  },
+  "single__XXIIIZ": {
+    "name": "single__XXIIIZ",
+    "kind": "single",
+    "terms": [
+      "XXIIIZ"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.04240650406952233,
+    "weight_mean": 3.0
+  },
+  "single__XZXIII": {
+    "name": "single__XZXIII",
+    "kind": "single",
+    "terms": [
+      "XZXIII"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.09293737230750482,
+    "weight_mean": 3.0
+  },
+  "single__ZYYIII": {
+    "name": "single__ZYYIII",
+    "kind": "single",
+    "terms": [
+      "ZYYIII"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.06404895239149441,
+    "weight_mean": 3.0
+  },
+  "single__IXXYYI": {
+    "name": "single__IXXYYI",
+    "kind": "single",
+    "terms": [
+      "IXXYYI"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03135646083485528,
+    "weight_mean": 4.0
+  },
+  "single__IYYIYY": {
+    "name": "single__IYYIYY",
+    "kind": "single",
+    "terms": [
+      "IYYIYY"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03866064938359275,
+    "weight_mean": 4.0
+  },
+  "single__IZIXZX": {
+    "name": "single__IZIXZX",
+    "kind": "single",
+    "terms": [
+      "IZIXZX"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.027809804755968708,
+    "weight_mean": 4.0
+  },
+  "single__XZXIIZ": {
+    "name": "single__XZXIIZ",
+    "kind": "single",
+    "terms": [
+      "XZXIIZ"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03911446853862155,
+    "weight_mean": 4.0
+  },
+  "single__YZYIZI": {
+    "name": "single__YZYIZI",
+    "kind": "single",
+    "terms": [
+      "YZYIZI"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.035065599963423524,
+    "weight_mean": 4.0
+  },
+  "single__IYYYZY": {
+    "name": "single__IYYYZY",
+    "kind": "single",
+    "terms": [
+      "IYYYZY"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.023575063270493586,
+    "weight_mean": 5.0
+  },
+  "single__XZXIXX": {
+    "name": "single__XZXIXX",
+    "kind": "single",
+    "terms": [
+      "XZXIXX"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.03225804589389627,
+    "weight_mean": 5.0
+  },
+  "single__YZYIYY": {
+    "name": "single__YZYIYY",
+    "kind": "single",
+    "terms": [
+      "YZYIYY"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.027363538326140975,
+    "weight_mean": 5.0
+  },
+  "single__YZYXXI": {
+    "name": "single__YZYXXI",
+    "kind": "single",
+    "terms": [
+      "YZYXXI"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.035422716622441855,
+    "weight_mean": 5.0
+  },
+  "single__YZYYYI": {
+    "name": "single__YZYYYI",
+    "kind": "single",
+    "terms": [
+      "YZYYYI"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.029391902705456913,
+    "weight_mean": 5.0
+  },
+  "single__XZXXZX": {
+    "name": "single__XZXXZX",
+    "kind": "single",
+    "terms": [
+      "XZXXZX"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.033832895814456865,
+    "weight_mean": 6.0
+  },
+  "single__XZXYZY": {
+    "name": "single__XZXYZY",
+    "kind": "single",
+    "terms": [
+      "XZXYZY"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.020638078023046773,
+    "weight_mean": 6.0
+  },
+  "single__YZYXZX": {
+    "name": "single__YZYXZX",
+    "kind": "single",
+    "terms": [
+      "YZYXZX"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.02818409410361666,
+    "weight_mean": 6.0
+  },
+  "single__YZYYZY": {
+    "name": "single__YZYYZY",
+    "kind": "single",
+    "terms": [
+      "YZYYZY"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.01543813873821119,
+    "weight_mean": 6.0
+  },
+  "single__IIIYIY": {
+    "name": "single__IIIYIY",
+    "kind": "single",
+    "terms": [
+      "IIIYIY"
+    ],
+    "weight_class": 2,
+    "roles": [
+      "min_variance",
+      "negative_baseline"
+    ],
+    "var_mean": 0.014586784796453731,
+    "weight_mean": 2.0
+  },
+  "wdual__w1__IIIIIZ+IIIIZI": {
+    "name": "wdual__w1__IIIIIZ+IIIIZI",
+    "kind": "wdual",
+    "terms": [
+      "IIIIIZ",
+      "IIIIZI"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.17305787430237057,
+    "weight_mean": 1.0
+  },
+  "wdual__w1__IIIIIZ+IZIIII": {
+    "name": "wdual__w1__IIIIIZ+IZIIII",
+    "kind": "wdual",
+    "terms": [
+      "IIIIIZ",
+      "IZIIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.15232888448710083,
+    "weight_mean": 1.0
+  },
+  "wdual__w1__IIIZII+IIZIII": {
+    "name": "wdual__w1__IIIZII+IIZIII",
+    "kind": "wdual",
+    "terms": [
+      "IIIZII",
+      "IIZIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.07573161085240278,
+    "weight_mean": 1.0
+  },
+  "wdual__w1__IIIZII+IZIIII": {
+    "name": "wdual__w1__IIIZII+IZIIII",
+    "kind": "wdual",
+    "terms": [
+      "IIIZII",
+      "IZIIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.08666272395663621,
+    "weight_mean": 1.0
+  },
+  "wdual__w1__IIIZII+ZIIIII": {
+    "name": "wdual__w1__IIIZII+ZIIIII",
+    "kind": "wdual",
+    "terms": [
+      "IIIZII",
+      "ZIIIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.0913271077767942,
+    "weight_mean": 1.0
+  },
+  "wtriple__w1__IIIIIZ+IIIIZI+IZIIII": {
+    "name": "wtriple__w1__IIIIIZ+IIIIZI+IZIIII",
+    "kind": "wtriple",
+    "terms": [
+      "IIIIIZ",
+      "IIIIZI",
+      "IZIIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.14430234251333354,
+    "weight_mean": 1.0
+  },
+  "wtriple__w1__IIIIIZ+IIZIII+ZIIIII": {
+    "name": "wtriple__w1__IIIIIZ+IIZIII+ZIIIII",
+    "kind": "wtriple",
+    "terms": [
+      "IIIIIZ",
+      "IIZIII",
+      "ZIIIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.12630519644710345,
+    "weight_mean": 1.0
+  },
+  "wtriple__w1__IIIIZI+IIIZII+IIZIII": {
+    "name": "wtriple__w1__IIIIZI+IIIZII+IIZIII",
+    "kind": "wtriple",
+    "terms": [
+      "IIIIZI",
+      "IIIZII",
+      "IIZIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.09323749342353486,
+    "weight_mean": 1.0
+  },
+  "wtriple__w1__IIIIZI+IIZIII+ZIIIII": {
+    "name": "wtriple__w1__IIIIZI+IIZIII+ZIIIII",
+    "kind": "wtriple",
+    "terms": [
+      "IIIIZI",
+      "IIZIII",
+      "ZIIIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.09643278595605576,
+    "weight_mean": 1.0
+  },
+  "wtriple__w1__IIIIZI+IZIIII+ZIIIII": {
+    "name": "wtriple__w1__IIIIZI+IZIIII+ZIIIII",
+    "kind": "wtriple",
+    "terms": [
+      "IIIIZI",
+      "IZIIII",
+      "ZIIIII"
+    ],
+    "weight_class": 1,
+    "roles": [],
+    "var_mean": 0.10372019469221139,
+    "weight_mean": 1.0
+  },
+  "wdual__w2__IIIYIY+IIIYYI": {
+    "name": "wdual__w2__IIIYIY+IIIYYI",
+    "kind": "wdual",
+    "terms": [
+      "IIIYIY",
+      "IIIYYI"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.03922635476126527,
+    "weight_mean": 2.0
+  },
+  "wdual__w2__IIIZIZ+XXIIII": {
+    "name": "wdual__w2__IIIZIZ+XXIIII",
+    "kind": "wdual",
+    "terms": [
+      "IIIZIZ",
+      "XXIIII"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.07409786834475857,
+    "weight_mean": 2.0
+  },
+  "wdual__w2__IIIZZI+ZZIIII": {
+    "name": "wdual__w2__IIIZZI+ZZIIII",
+    "kind": "wdual",
+    "terms": [
+      "IIIZZI",
+      "ZZIIII"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.09207569730640566,
+    "weight_mean": 2.0
+  },
+  "wdual__w2__IIZIZI+IZZIII": {
+    "name": "wdual__w2__IIZIZI+IZZIII",
+    "kind": "wdual",
+    "terms": [
+      "IIZIZI",
+      "IZZIII"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.06357031175328273,
+    "weight_mean": 2.0
+  },
+  "wdual__w2__IIZZII+ZIIIIZ": {
+    "name": "wdual__w2__IIZZII+ZIIIIZ",
+    "kind": "wdual",
+    "terms": [
+      "IIZZII",
+      "ZIIIIZ"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.05905186895850608,
+    "weight_mean": 2.0
+  },
+  "wtriple__w2__IIIXXI+IZZIII+ZIIIIZ": {
+    "name": "wtriple__w2__IIIXXI+IZZIII+ZIIIIZ",
+    "kind": "wtriple",
+    "terms": [
+      "IIIXXI",
+      "IZZIII",
+      "ZIIIIZ"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.07418195168639975,
+    "weight_mean": 2.0
+  },
+  "wtriple__w2__IIIZIZ+IZIIIZ+ZZIIII": {
+    "name": "wtriple__w2__IIIZIZ+IZIIIZ+ZZIIII",
+    "kind": "wtriple",
+    "terms": [
+      "IIIZIZ",
+      "IZIIIZ",
+      "ZZIIII"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.06447513466438111,
+    "weight_mean": 2.0
+  },
+  "wtriple__w2__IIZIIZ+ZIIIZI+ZIIZII": {
+    "name": "wtriple__w2__IIZIIZ+ZIIIZI+ZIIZII",
+    "kind": "wtriple",
+    "terms": [
+      "IIZIIZ",
+      "ZIIIZI",
+      "ZIIZII"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.047058560335931955,
+    "weight_mean": 2.0
+  },
+  "wtriple__w2__IYYIII+IZZIII+ZIIIIZ": {
+    "name": "wtriple__w2__IYYIII+IZZIII+ZIIIIZ",
+    "kind": "wtriple",
+    "terms": [
+      "IYYIII",
+      "IZZIII",
+      "ZIIIIZ"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.08114846719374245,
+    "weight_mean": 2.0
+  },
+  "wtriple__w2__IZIZII+XXIIII+ZIIIZI": {
+    "name": "wtriple__w2__IZIZII+XXIIII+ZIIIZI",
+    "kind": "wtriple",
+    "terms": [
+      "IZIZII",
+      "XXIIII",
+      "ZIIIZI"
+    ],
+    "weight_class": 2,
+    "roles": [],
+    "var_mean": 0.06218727045200655,
+    "weight_mean": 2.0
+  },
+  "wdual__w3__IIIXZX+IIIZXX": {
+    "name": "wdual__w3__IIIXZX+IIIZXX",
+    "kind": "wdual",
+    "terms": [
+      "IIIXZX",
+      "IIIZXX"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.06568146798308022,
+    "weight_mean": 3.0
+  },
+  "wdual__w3__IIZIYY+IZIXXI": {
+    "name": "wdual__w3__IIZIYY+IZIXXI",
+    "kind": "wdual",
+    "terms": [
+      "IIZIYY",
+      "IZIXXI"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.028942203263458248,
+    "weight_mean": 3.0
+  },
+  "wdual__w3__IZIYYI+YYZIII": {
+    "name": "wdual__w3__IZIYYI+YYZIII",
+    "kind": "wdual",
+    "terms": [
+      "IZIYYI",
+      "YYZIII"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.050873948734436736,
+    "weight_mean": 3.0
+  },
+  "wdual__w3__XXIIIZ+XXIZII": {
+    "name": "wdual__w3__XXIIIZ+XXIZII",
+    "kind": "wdual",
+    "terms": [
+      "XXIIIZ",
+      "XXIZII"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.04644641281257077,
+    "weight_mean": 3.0
+  },
+  "wdual__w3__XXIIZI+XXZIII": {
+    "name": "wdual__w3__XXIIZI+XXZIII",
+    "kind": "wdual",
+    "terms": [
+      "XXIIZI",
+      "XXZIII"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.06544806392003039,
+    "weight_mean": 3.0
+  },
+  "wtriple__w3__IIIXXZ+IXXIZI+IZIYYI": {
+    "name": "wtriple__w3__IIIXXZ+IXXIZI+IZIYYI",
+    "kind": "wtriple",
+    "terms": [
+      "IIIXXZ",
+      "IXXIZI",
+      "IZIYYI"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.04433271106015374,
+    "weight_mean": 3.0
+  },
+  "wtriple__w3__IIIXXZ+XXIIZI+YZYIII": {
+    "name": "wtriple__w3__IIIXXZ+XXIIZI+YZYIII",
+    "kind": "wtriple",
+    "terms": [
+      "IIIXXZ",
+      "XXIIZI",
+      "YZYIII"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.05966047904108227,
+    "weight_mean": 3.0
+  },
+  "wtriple__w3__IIIXZX+IYYZII+ZIIYYI": {
+    "name": "wtriple__w3__IIIXZX+IYYZII+ZIIYYI",
+    "kind": "wtriple",
+    "terms": [
+      "IIIXZX",
+      "IYYZII",
+      "ZIIYYI"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.05130931529831381,
+    "weight_mean": 3.0
+  },
+  "wtriple__w3__IIZIYY+YYIIIZ+ZIIIXX": {
+    "name": "wtriple__w3__IIZIYY+YYIIIZ+ZIIIXX",
+    "kind": "wtriple",
+    "terms": [
+      "IIZIYY",
+      "YYIIIZ",
+      "ZIIIXX"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.035342369040327455,
+    "weight_mean": 3.0
+  },
+  "wtriple__w3__IIZYYI+IXXIZI+ZIIYYI": {
+    "name": "wtriple__w3__IIZYYI+IXXIZI+ZIIYYI",
+    "kind": "wtriple",
+    "terms": [
+      "IIZYYI",
+      "IXXIZI",
+      "ZIIYYI"
+    ],
+    "weight_class": 3,
+    "roles": [],
+    "var_mean": 0.03534129448308313,
+    "weight_mean": 3.0
+  },
+  "wdual__w4__IXXIXX+IYYIXX": {
+    "name": "wdual__w4__IXXIXX+IYYIXX",
+    "kind": "wdual",
+    "terms": [
+      "IXXIXX",
+      "IYYIXX"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03517297100229803,
+    "weight_mean": 4.0
+  },
+  "wdual__w4__IXXXXI+IYYIYY": {
+    "name": "wdual__w4__IXXXXI+IYYIYY",
+    "kind": "wdual",
+    "terms": [
+      "IXXXXI",
+      "IYYIYY"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03955568346145966,
+    "weight_mean": 4.0
+  },
+  "wdual__w4__IXXXXI+ZIIYZY": {
+    "name": "wdual__w4__IXXXXI+ZIIYZY",
+    "kind": "wdual",
+    "terms": [
+      "IXXXXI",
+      "ZIIYZY"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.02884118741386032,
+    "weight_mean": 4.0
+  },
+  "wdual__w4__IYYXXI+YZYIZI": {
+    "name": "wdual__w4__IYYXXI+YZYIZI",
+    "kind": "wdual",
+    "terms": [
+      "IYYXXI",
+      "YZYIZI"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.04033407141434629,
+    "weight_mean": 4.0
+  },
+  "wdual__w4__XXIYYI+YYIIYY": {
+    "name": "wdual__w4__XXIYYI+YYIIYY",
+    "kind": "wdual",
+    "terms": [
+      "XXIYYI",
+      "YYIIYY"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03088926708066244,
+    "weight_mean": 4.0
+  },
+  "wtriple__w4__IIZXZX+IXXIYY+XXIIXX": {
+    "name": "wtriple__w4__IIZXZX+IXXIYY+XXIIXX",
+    "kind": "wtriple",
+    "terms": [
+      "IIZXZX",
+      "IXXIYY",
+      "XXIIXX"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03334856043192985,
+    "weight_mean": 4.0
+  },
+  "wtriple__w4__IIZYZY+IYYYYI+YYIIYY": {
+    "name": "wtriple__w4__IIZYZY+IYYYYI+YYIIYY",
+    "kind": "wtriple",
+    "terms": [
+      "IIZYZY",
+      "IYYYYI",
+      "YYIIYY"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03289043173746646,
+    "weight_mean": 4.0
+  },
+  "wtriple__w4__IXXIYY+IYYIYY+YYIYYI": {
+    "name": "wtriple__w4__IXXIYY+IYYIYY+YYIYYI",
+    "kind": "wtriple",
+    "terms": [
+      "IXXIYY",
+      "IYYIYY",
+      "YYIYYI"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03870213968298198,
+    "weight_mean": 4.0
+  },
+  "wtriple__w4__IYYIXX+IYYXXI+XXIIYY": {
+    "name": "wtriple__w4__IYYIXX+IYYXXI+XXIIYY",
+    "kind": "wtriple",
+    "terms": [
+      "IYYIXX",
+      "IYYXXI",
+      "XXIIYY"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.03564779646053783,
+    "weight_mean": 4.0
+  },
+  "wtriple__w4__IYYXXI+YYIIXX+YYIXXI": {
+    "name": "wtriple__w4__IYYXXI+YYIIXX+YYIXXI",
+    "kind": "wtriple",
+    "terms": [
+      "IYYXXI",
+      "YYIIXX",
+      "YYIXXI"
+    ],
+    "weight_class": 4,
+    "roles": [],
+    "var_mean": 0.04278600862932063,
+    "weight_mean": 4.0
+  },
+  "wdual__w5__IXXYZY+XXIYZY": {
+    "name": "wdual__w5__IXXYZY+XXIYZY",
+    "kind": "wdual",
+    "terms": [
+      "IXXYZY",
+      "XXIYZY"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.01714450909926629,
+    "weight_mean": 5.0
+  },
+  "wdual__w5__IXXYZY+XZXIXX": {
+    "name": "wdual__w5__IXXYZY+XZXIXX",
+    "kind": "wdual",
+    "terms": [
+      "IXXYZY",
+      "XZXIXX"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.024838562133614094,
+    "weight_mean": 5.0
+  },
+  "wdual__w5__XXIYZY+YYIYZY": {
+    "name": "wdual__w5__XXIYZY+YYIYZY",
+    "kind": "wdual",
+    "terms": [
+      "XXIYZY",
+      "YYIYZY"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.02285261204643032,
+    "weight_mean": 5.0
+  },
+  "wdual__w5__XZXIXX+XZXXXI": {
+    "name": "wdual__w5__XZXIXX+XZXXXI",
+    "kind": "wdual",
+    "terms": [
+      "XZXIXX",
+      "XZXXXI"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.0365863872926287,
+    "weight_mean": 5.0
+  },
+  "wdual__w5__YYIXZX+YZYIYY": {
+    "name": "wdual__w5__YYIXZX+YZYIYY",
+    "kind": "wdual",
+    "terms": [
+      "YYIXZX",
+      "YZYIYY"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.03018298722004406,
+    "weight_mean": 5.0
+  },
+  "wtriple__w5__IXXXZX+XZXYYI+YZYYYI": {
+    "name": "wtriple__w5__IXXXZX+XZXYYI+YZYYYI",
+    "kind": "wtriple",
+    "terms": [
+      "IXXXZX",
+      "XZXYYI",
+      "YZYYYI"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.03197631222630647,
+    "weight_mean": 5.0
+  },
+  "wtriple__w5__IXXYZY+IYYYZY+YZYIXX": {
+    "name": "wtriple__w5__IXXYZY+IYYYZY+YZYIXX",
+    "kind": "wtriple",
+    "terms": [
+      "IXXYZY",
+      "IYYYZY",
+      "YZYIXX"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.02405330475327254,
+    "weight_mean": 5.0
+  },
+  "wtriple__w5__IXXYZY+XXIXZX+YZYIYY": {
+    "name": "wtriple__w5__IXXYZY+XXIXZX+YZYIYY",
+    "kind": "wtriple",
+    "terms": [
+      "IXXYZY",
+      "XXIXZX",
+      "YZYIYY"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.024636037013465627,
+    "weight_mean": 5.0
+  },
+  "wtriple__w5__IYYYZY+XXIYZY+XZXIXX": {
+    "name": "wtriple__w5__IYYYZY+XXIYZY+XZXIXX",
+    "kind": "wtriple",
+    "terms": [
+      "IYYYZY",
+      "XXIYZY",
+      "XZXIXX"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.024234349663196837,
+    "weight_mean": 5.0
+  },
+  "wtriple__w5__XXIXZX+XXIYZY+YYIYZY": {
+    "name": "wtriple__w5__XXIXZX+XXIYZY+YYIYZY",
+    "kind": "wtriple",
+    "terms": [
+      "XXIXZX",
+      "XXIYZY",
+      "YYIYZY"
+    ],
+    "weight_class": 5,
+    "roles": [],
+    "var_mean": 0.024943572811261545,
+    "weight_mean": 5.0
+  },
+  "wdual__w6__XZXXZX+XZXYZY": {
+    "name": "wdual__w6__XZXXZX+XZXYZY",
+    "kind": "wdual",
+    "terms": [
+      "XZXXZX",
+      "XZXYZY"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.02723548691875182,
+    "weight_mean": 6.0
+  },
+  "wdual__w6__XZXXZX+YZYXZX": {
+    "name": "wdual__w6__XZXXZX+YZYXZX",
+    "kind": "wdual",
+    "terms": [
+      "XZXXZX",
+      "YZYXZX"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.031008494959036764,
+    "weight_mean": 6.0
+  },
+  "wdual__w6__XZXXZX+YZYYZY": {
+    "name": "wdual__w6__XZXXZX+YZYYZY",
+    "kind": "wdual",
+    "terms": [
+      "XZXXZX",
+      "YZYYZY"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.024635517276334028,
+    "weight_mean": 6.0
+  },
+  "wdual__w6__XZXYZY+YZYXZX": {
+    "name": "wdual__w6__XZXYZY+YZYXZX",
+    "kind": "wdual",
+    "terms": [
+      "XZXYZY",
+      "YZYXZX"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.024411086063331717,
+    "weight_mean": 6.0
+  },
+  "wdual__w6__YZYXZX+YZYYZY": {
+    "name": "wdual__w6__YZYXZX+YZYYZY",
+    "kind": "wdual",
+    "terms": [
+      "YZYXZX",
+      "YZYYZY"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.021811116420913927,
+    "weight_mean": 6.0
+  },
+  "wtriple__w6__XZXXZX+XZXYZY+YZYXZX": {
+    "name": "wtriple__w6__XZXXZX+XZXYZY+YZYXZX",
+    "kind": "wtriple",
+    "terms": [
+      "XZXXZX",
+      "XZXYZY",
+      "YZYXZX"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.02755168931370677,
+    "weight_mean": 6.0
+  },
+  "wtriple__w6__XZXXZX+XZXYZY+YZYYZY": {
+    "name": "wtriple__w6__XZXXZX+XZXYZY+YZYYZY",
+    "kind": "wtriple",
+    "terms": [
+      "XZXXZX",
+      "XZXYZY",
+      "YZYYZY"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.02330303752523828,
+    "weight_mean": 6.0
+  },
+  "wtriple__w6__XZXXZX+YZYXZX+YZYYZY": {
+    "name": "wtriple__w6__XZXXZX+YZYXZX+YZYYZY",
+    "kind": "wtriple",
+    "terms": [
+      "XZXXZX",
+      "YZYXZX",
+      "YZYYZY"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.025818376218761572,
+    "weight_mean": 6.0
+  },
+  "wtriple__w6__XZXYZY+YZYXZX+YZYYZY": {
+    "name": "wtriple__w6__XZXYZY+YZYXZX+YZYYZY",
+    "kind": "wtriple",
+    "terms": [
+      "XZXYZY",
+      "YZYXZX",
+      "YZYYZY"
+    ],
+    "weight_class": 6,
+    "roles": [],
+    "var_mean": 0.021420103621624876,
+    "weight_mean": 6.0
+  },
+  "rand2__d0": {
+    "name": "rand2__d0",
+    "kind": "rand",
+    "terms": [
+      "IIIZII",
+      "IIIIZZ"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.10718473755424196,
+    "weight_mean": 1.5
+  },
+  "rand2__d1": {
+    "name": "rand2__d1",
+    "kind": "rand",
+    "terms": [
+      "YYIIIZ",
+      "XZXZII"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.05218338473318799,
+    "weight_mean": 3.5
+  },
+  "rand2__d2": {
+    "name": "rand2__d2",
+    "kind": "rand",
+    "terms": [
+      "ZIIIXX",
+      "XXIXXI"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.040239267096448414,
+    "weight_mean": 3.5
+  },
+  "rand2__d3": {
+    "name": "rand2__d3",
+    "kind": "rand",
+    "terms": [
+      "IIZYYI",
+      "IXXYYI"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.033861961716866666,
+    "weight_mean": 3.5
+  },
+  "rand2__d4": {
+    "name": "rand2__d4",
+    "kind": "rand",
+    "terms": [
+      "IYYXXI",
+      "IZIZII"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.04796887237876443,
+    "weight_mean": 3.0
+  },
+  "rand3__d0": {
+    "name": "rand3__d0",
+    "kind": "rand",
+    "terms": [
+      "IIIIYY",
+      "IYYXZX",
+      "XXZIII"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.07141387334347986,
+    "weight_mean": 3.3333333333333335
+  },
+  "rand3__d1": {
+    "name": "rand3__d1",
+    "kind": "rand",
+    "terms": [
+      "IIIYIY",
+      "IXXIYY",
+      "YZYIZI"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.025538046585204185,
+    "weight_mean": 3.3333333333333335
+  },
+  "rand3__d2": {
+    "name": "rand3__d2",
+    "kind": "rand",
+    "terms": [
+      "YZYIYY",
+      "IXXXZX",
+      "XXZIII"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.04868852446299939,
+    "weight_mean": 4.333333333333333
+  },
+  "rand3__d3": {
+    "name": "rand3__d3",
+    "kind": "rand",
+    "terms": [
+      "IYYYZY",
+      "IZIYZY",
+      "IXXXXI"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.027390177339229715,
+    "weight_mean": 4.333333333333333
+  },
+  "rand3__d4": {
+    "name": "rand3__d4",
+    "kind": "rand",
+    "terms": [
+      "IYYYZY",
+      "IIZXXI",
+      "IZZIII"
+    ],
+    "weight_class": null,
+    "roles": [],
+    "var_mean": 0.05177114323863483,
+    "weight_mean": 3.3333333333333335
+  }
+}

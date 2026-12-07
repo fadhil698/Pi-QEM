@@ -1,0 +1,10 @@
+note,set,kind,feature_mode,n_terms,rows_per_term,n_train,train_mse,test_mse,train_r2,test_r2,n_samples,n_features
+cached,all,all,onehot,14,142.85714285714286,2000,,,,,,
+cached,single__IIIZ,single,onehot,1,2000.0,2000,,,,,,
+cached,single__ZZII,single,onehot,1,2000.0,2000,,,,,,
+cached,single__XXYY,single,onehot,1,2000.0,2000,,,,,,
+,single__XXXX,single,onehot,1,2000.0,2000,5.8102564310103956e-05,0.0004667269859716218,0.9994593718022502,0.9958188729103835,2000.0,33.0
+cached,single__ZIII,single,onehot,1,2000.0,2000,,,,,,
+cached,all,all,none,14,142.85714285714286,2000,,,,,,
+cached,single__IIIZ,single,none,1,2000.0,2000,,,,,,
+cached,single__XXYY,single,none,1,2000.0,2000,,,,,,

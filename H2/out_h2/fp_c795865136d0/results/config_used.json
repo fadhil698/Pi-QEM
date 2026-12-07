@@ -1,0 +1,113 @@
+{
+  "seed": 170,
+  "output_dir": "out_h2",
+  "molecule": {
+    "name": "H2",
+    "source": "qiskit",
+    "active_space": "4q",
+    "reference_bond_length": 0.735,
+    "bond_lengths": [
+      0.5,
+      0.74,
+      1.5,
+      3.0
+    ],
+    "cache_dir": "hamiltonians",
+    "full_space_check": false
+  },
+  "ansatz": {
+    "rotation_blocks": [
+      "ry"
+    ],
+    "entanglement": "linear",
+    "entanglement_blocks": "cx",
+    "reps": 3,
+    "theta_min": -3.14159,
+    "theta_max": 3.14159
+  },
+  "noise": {
+    "kind": "fake_backend",
+    "backend": "FakeMumbaiV2",
+    "layout": "auto",
+    "transpile": true,
+    "optimization_level": 1,
+    "seed_transpiler": 170,
+    "mock_strength": 0,
+    "readout_error": "none"
+  },
+  "variance": {
+    "M": 4000,
+    "n_boot": 200,
+    "batch": 500
+  },
+  "observables": {
+    "single_per_weight": 0,
+    "wdual_per_weight": 0,
+    "wtriple_per_weight": 0,
+    "random_pairs": 0,
+    "random_triples": 0,
+    "include_extremes": true
+  },
+  "data": {
+    "n_circuits": 2000,
+    "n_test_per_term": 50,
+    "precision": 0.001,
+    "ideal_mode": "exact",
+    "chunk": 50,
+    "workers": 10
+  },
+  "train": {
+    "n_estimators": 100,
+    "random_state": 42,
+    "test_size": 0.2,
+    "feature_modes": [
+      "none"
+    ],
+    "ablation": {
+      "enabled": false,
+      "feature_mode": "none",
+      "sets": [
+        "all",
+        "role:max_variance",
+        "role:min_variance"
+      ]
+    }
+  },
+  "learning_curve": {
+    "enabled": true,
+    "sets": [
+      "all",
+      "role:max_variance",
+      "role:min_variance"
+    ],
+    "sizes": [
+      250,
+      500,
+      1000,
+      1500,
+      2000
+    ],
+    "max_size": 2000,
+    "n_repeats": 5
+  },
+  "levelA": {
+    "n_random_theta": 20,
+    "restarts": 20,
+    "zne": false,
+    "chem_acc_mha": 1.6
+  },
+  "levelB": {
+    "enabled": true,
+    "bond_lengths": [
+      0.74
+    ],
+    "sets": [
+      "all",
+      "role:max_variance",
+      "role:min_variance"
+    ],
+    "n_runs": 20,
+    "maxiter": 500,
+    "include_noisy": true
+  }
+}

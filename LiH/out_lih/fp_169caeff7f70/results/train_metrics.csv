@@ -1,0 +1,8 @@
+note,set,kind,feature_mode,n_terms,rows_per_term,n_train
+cached,all,all,none,117,68.37606837606837,8000
+cached,single__IIIIIZ,single,none,1,8000.0,8000
+cached,single__IIIIZI,single,none,1,8000.0,8000
+cached,single__YZYYZY,single,none,1,8000.0,8000
+cached,single__ZIIYZY,single,none,1,8000.0,8000
+cached,single__XZXXZX,single,none,1,8000.0,8000
+cached,single__IIIZII,single,none,1,8000.0,8000

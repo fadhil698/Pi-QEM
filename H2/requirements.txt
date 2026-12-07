@@ -1,0 +1,23 @@
+# requirements.txt -- pipeline Pi-QEM / RF-QEM (h2_qem/ dan lih_qem/)
+# Baris bertanda "pin" diambil dari requirements.txt venv Anda yang sudah ada di project.
+# Baris tanpa versi = dipakai kode tetapi belum ada di requirements.txt lama; pip akan memilih
+# versi yang cocok dengan numpy/pandas di atas. Setelah terpasang, kunci dengan: pip freeze
+
+# --- pin dari venv Anda ---
+joblib==1.5.2
+numpy==2.4.4
+pandas==3.0.2
+qiskit==2.2.3
+qiskit_aer
+qiskit_algorithms==0.4.0
+qiskit_ibm_runtime==0.43.1
+qiskit_nature==0.7.2
+scikit_learn==1.8.0
+tqdm==4.67.1
+
+# --- dipakai kode h2_qem/ tetapi tidak ada di daftar lama ---
+scipy              # exact_engine (L-BFGS-B, eigsh), observables (spearmanr), hamiltonian (erf)
+matplotlib         # plots.py (6 figure PNG + PDF)
+pyyaml             # common.py membaca config_h2.yaml
+pyscf              # HANYA untuk stage ham dengan source=qiskit (PySCFDriver); tidak perlu di
+                   # server bila hamiltonians/ hasil cache ikut dikirim oleh sync.py push

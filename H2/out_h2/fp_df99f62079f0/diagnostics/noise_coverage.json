@@ -1,0 +1,141 @@
+{
+  "noise_kind": "fake_backend",
+  "aer_noiseless": {
+    "mean": 0.0008274728713215039,
+    "max": 0.0023290601346830676
+  },
+  "aer_noiseless_info": {
+    "kind": "NoisyAer",
+    "noiseless": true,
+    "transpile": false,
+    "layout": null,
+    "ops": {
+      "ry": 16,
+      "cx": 9,
+      "barrier": 6
+    },
+    "depth": 13,
+    "backend": null,
+    "readout_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "noisy_cfg": {
+    "mean": 0.06076436704244604,
+    "max": 0.3182294333536415
+  },
+  "noisy_cfg_info": {
+    "kind": "NoisyAer",
+    "noiseless": false,
+    "transpile": true,
+    "layout": [
+      1,
+      4,
+      7,
+      6
+    ],
+    "ops": {
+      "sx": 32,
+      "rz": 32,
+      "cx": 9,
+      "barrier": 6
+    },
+    "depth": 25,
+    "backend": "FakeMumbaiV2",
+    "readout_error": [
+      0.02,
+      0.03,
+      0.04,
+      0.05
+    ]
+  },
+  "noisy_h2style": {
+    "mean": 0.09196556462669365,
+    "max": 0.394835976614978
+  },
+  "noisy_h2style_info": {
+    "kind": "NoisyAer",
+    "noiseless": false,
+    "transpile": false,
+    "layout": null,
+    "ops": {
+      "ry": 16,
+      "cx": 9,
+      "barrier": 6
+    },
+    "depth": 13,
+    "backend": "FakeMumbaiV2",
+    "readout_error": [
+      0.02,
+      0.03,
+      0.04,
+      0.05
+    ]
+  },
+  "shot_noise_floor": 0.0008274728713215039,
+  "noise_visible_cfg": true,
+  "noise_visible_h2style": true,
+  "noise_model_instructions": [
+    "cx",
+    "id",
+    "measure",
+    "reset",
+    "sx",
+    "x"
+  ],
+  "logical_cx": 9,
+  "isa_two_qubit_ops": {
+    "cx": 9
+  },
+  "layout_native_path": true,
+  "top_layout_candidates": [
+    [
+      0.06471,
+      [
+        1,
+        4,
+        7,
+        6
+      ]
+    ],
+    [
+      0.06503,
+      [
+        17,
+        18,
+        21,
+        23
+      ]
+    ],
+    [
+      0.07282,
+      [
+        1,
+        4,
+        7,
+        10
+      ]
+    ],
+    [
+      0.07331,
+      [
+        18,
+        21,
+        23,
+        24
+      ]
+    ],
+    [
+      0.07484,
+      [
+        19,
+        22,
+        25,
+        26
+      ]
+    ]
+  ]
+}

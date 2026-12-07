@@ -1,0 +1,144 @@
+{
+  "noise_kind": "fake_backend",
+  "aer_noiseless": {
+    "mean": 0.0007767237861762624,
+    "max": 0.002266919003017842
+  },
+  "aer_noiseless_info": {
+    "kind": "NoisyAer",
+    "noiseless": true,
+    "transpile": false,
+    "layout": null,
+    "ops": {
+      "ry": 12,
+      "cx": 6,
+      "barrier": 4
+    },
+    "depth": 9,
+    "backend": null,
+    "readout_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coherent_cx_rad": 0.0
+  },
+  "noisy_cfg": {
+    "mean": 0.04621546819031997,
+    "max": 0.13937431056518124
+  },
+  "noisy_cfg_info": {
+    "kind": "NoisyAer",
+    "noiseless": false,
+    "transpile": true,
+    "layout": [
+      1,
+      4,
+      7,
+      6
+    ],
+    "ops": {
+      "sx": 24,
+      "rz": 24,
+      "cx": 6,
+      "barrier": 4
+    },
+    "depth": 18,
+    "backend": "FakeMumbaiV2",
+    "readout_error": [
+      0.020199999999999996,
+      0.015100000000000002,
+      0.02059999999999995,
+      0.013000000000000012
+    ],
+    "coherent_cx_rad": 0.0
+  },
+  "noisy_h2style": {
+    "mean": 0.07895412270028866,
+    "max": 0.2098740936168606
+  },
+  "noisy_h2style_info": {
+    "kind": "NoisyAer",
+    "noiseless": false,
+    "transpile": false,
+    "layout": null,
+    "ops": {
+      "ry": 12,
+      "cx": 6,
+      "barrier": 4
+    },
+    "depth": 9,
+    "backend": "FakeMumbaiV2",
+    "readout_error": [
+      0.02089999999999992,
+      0.020199999999999996,
+      0.014100000000000001,
+      0.03710000000000002
+    ],
+    "coherent_cx_rad": 0.0
+  },
+  "shot_noise_floor": 0.0007767237861762624,
+  "noise_visible_cfg": true,
+  "noise_visible_h2style": true,
+  "noise_model_instructions": [
+    "cx",
+    "id",
+    "measure",
+    "reset",
+    "sx",
+    "x"
+  ],
+  "logical_cx": 6,
+  "isa_two_qubit_ops": {
+    "cx": 6
+  },
+  "layout_native_path": true,
+  "top_layout_candidates": [
+    [
+      0.06471,
+      [
+        1,
+        4,
+        7,
+        6
+      ]
+    ],
+    [
+      0.06503,
+      [
+        17,
+        18,
+        21,
+        23
+      ]
+    ],
+    [
+      0.07282,
+      [
+        1,
+        4,
+        7,
+        10
+      ]
+    ],
+    [
+      0.07331,
+      [
+        18,
+        21,
+        23,
+        24
+      ]
+    ],
+    [
+      0.07484,
+      [
+        19,
+        22,
+        25,
+        26
+      ]
+    ]
+  ]
+}

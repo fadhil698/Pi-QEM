@@ -1,0 +1,8 @@
+note,set,kind,feature_mode,n_terms,rows_per_term,n_train
+cached,all,all,onehot,117,17.094017094017094,2000
+cached,single__IIIIIZ,single,onehot,1,2000.0,2000
+cached,single__YYIIII,single,onehot,1,2000.0,2000
+cached,single__YZYYZY,single,onehot,1,2000.0,2000
+cached,single__ZIIYZY,single,onehot,1,2000.0,2000
+cached,single__XZXXZX,single,onehot,1,2000.0,2000
+cached,single__IIIZII,single,onehot,1,2000.0,2000
