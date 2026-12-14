@@ -8,13 +8,13 @@ Koneksi (dua mode):
 
   MODE EKSPLISIT (default)  -- tidak butuh ~/.ssh/config. sync.py membuat file config SSH sementara
       dari opsi di bawah (jump host + target + key), lalu memakainya untuk semua perintah:
-          --proxy-jump yano001@login2.hpc.brin.go.id     (ProxyJump / "mahameru")
-          --remote-user yanoar --remote-host 10.10.240.19 (target / "quasi09")
+          --proxy-jump <user>@<jump-host>     (ProxyJump)
+          --remote-user <user> --remote-host <remote-host> (target)
           --ssh-key ~/.ssh/id_ed25519
       Pakai --proxy-jump none bila server bisa dicapai langsung.
 
   MODE ALIAS  -- pakai nama Host dari ssh config Anda sendiri:
-          python sync.py --ssh-host quasi09 check
+          python sync.py --ssh-host my-server check
       (butuh ssh config yang valid di mesin tempat sync.py dijalankan; IdentityFile bergaya
        "C:\\Users\\..." di config Windows TIDAK terbaca di WSL/Linux -> pakai mode eksplisit.)
 
@@ -80,12 +80,12 @@ import tempfile
 from pathlib import Path
 
 # ====== KONFIGURASI DEFAULT (ubah di sini, atau pakai opsi CLI) =================
-DEFAULT_PROXY_JUMP = "yano001@login2.hpc.brin.go.id"   # "mahameru"; "none" = tanpa jump host
-DEFAULT_REMOTE_USER = "yanoar"                         # "quasi09"
-DEFAULT_REMOTE_HOST = "10.10.240.19"
-DEFAULT_REMOTE_DIR = "/clusterfs/staff/yanoar/ml_qemV3/h2_qem"   # folder khusus H2 (terpisah dari lih_qem)
+DEFAULT_PROXY_JUMP = "<user>@<jump-host>"   # "none" = tanpa jump host
+DEFAULT_REMOTE_USER = "<user>"
+DEFAULT_REMOTE_HOST = "<remote-host>"
+DEFAULT_REMOTE_DIR = "/path/to/remote/h2_qem"   # folder khusus H2 (terpisah dari lih_qem)
 DEFAULT_SSH_KEY_PATH = str(Path.home() / ".ssh" / "id_ed25519")
-DEFAULT_TRANSPORT = "tar"                 # server quasi09 tidak punya rsync -> pakai ssh + tar
+DEFAULT_TRANSPORT = "tar"                 # server my-server tidak punya rsync -> pakai ssh + tar
 DEFAULT_OUTPUT_DIR = "out_h2_v2"             # = common.DEFAULTS["output_dir"]
 DEFAULT_LOG_NAME = "run_history_h2.log"   # ditulis run_h2.py di folder kerja
 # ================================================================================
@@ -425,7 +425,7 @@ def build_parser():
     g.add_argument("--remote-host", default=DEFAULT_REMOTE_HOST)
     g.add_argument("--port", type=int, default=22)
     g.add_argument("--ssh-key", default=DEFAULT_SSH_KEY_PATH, help="path private key DI MESIN INI")
-    g.add_argument("--ssh-host", default=None, help="MODE ALIAS: nama Host di ssh config (mis. quasi09)")
+    g.add_argument("--ssh-host", default=None, help="MODE ALIAS: nama Host di ssh config (mis. my-server)")
     g.add_argument("--ssh-config", default=None, help="file ssh config alternatif (-F)")
     p.add_argument("--remote-dir", default=DEFAULT_REMOTE_DIR, help="folder h2_qem di server")
     p.add_argument("--local-dir", default=str(Path(__file__).resolve().parent),
