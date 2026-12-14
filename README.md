@@ -253,9 +253,11 @@ If you use this code, please cite:
   title   = {Pauli Weight Hamiltonian Term Selection for Optimized Machine Learning-Based Quantum Error Mitigation},
   author  = {Shiddiq, Fadhil Fatih and Tarigan, Darell Timothy and Prihadi, Hadyan Luthfan and Kosasih, Jusak S. and
              Sarwono, Yanoar P. and Kwek, Leong-Chuan and Zen, Freddy Permana},
-  journal = {Quantum Science and Technology},
-  note    = {submitted},
-  year    = {2026}
+  year          = {2026}
+  eprint        = {2606.31195},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2606.31195}
 }
 ```
 
